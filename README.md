@@ -78,7 +78,7 @@ In autonomous mode, the ultrasonic sensor detects obstacles. The sensor is mount
 - Pragyan Nanda  
 - Punit  
 - Jitesh Kumar  
-- Abihnav Kashyap  
+- Abhinav Kashyap  
 - Priyansh  
 
 ## Mentor
